@@ -18,7 +18,7 @@
 }:
 
 let
-  version = "2.4.2";
+  version = "2.4.3";
 
   # Platform mapping: Nix system -> OpenCode release target
   platformMap = {
@@ -33,10 +33,10 @@ let
 
   # Per-platform hashes (nix-prefetch-url, no --unpack)
   hashes = {
-    "linux-x64" = "sha256-RSkSKI+TTRdxvVvQ2GEbo6atw9s6wzM8N/rPNzdwumY=";
-    "linux-arm64" = "sha256-v40Y3ehyJGKTQf85jnbHwXIWubQGr/xyi2waXBNqv5M=";
-    "darwin-x64" = "sha256-6kIEp1YCzk8dISHHgaFfo69tHEKFz4tq6B9hp23soqI=";
-    "darwin-arm64" = "sha256-1ajJ+0sSHr1THZNp17ps6K+RydTVHWaF27TgxyJPpfM=";
+    "linux-x64" = "sha256-G/UJ6AVbAGk78U0WI/10cSp8bBB1ZeKs84BElE51Ndc=";
+    "linux-arm64" = "sha256-bHOQo5GRewwkGhUwsu+0CsclXZosSd02P1x9yBeK2us=";
+    "darwin-x64" = "sha256-WbMViQIblvaBfgTG5NDKXukpIzo54RrsNfH7ibgneqw=";
+    "darwin-arm64" = "sha256-gaerz0WH4tSP+BQgakGun/OTfv7BVetOdNS6A05ngjM=";
   };
 
   src = fetchurl {

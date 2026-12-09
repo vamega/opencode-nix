@@ -19,7 +19,7 @@
   glib ? null,
   binName ? "opencode-desktop",
 }: let
-  version = "2.4.6";
+  version = "2.5.0";
 
   platformMap = {
     "x86_64-linux" = {
@@ -44,10 +44,10 @@
     (throw "Unsupported platform: ${stdenv.hostPlatform.system}");
 
   hashes = {
-    "linux-amd64" = "sha256-Kh69mU4OZ59RRh1Jkktuvl1tAk4r8Wb0dQlheeFF4K4=";
-    "linux-arm64" = "sha256-ZmGWTzRxIRkj7nTYIk4AKCytu9QUinxUZSz0zOJbSHA=";
-    "mac-x64" = "sha256-o1kNvXMZQoGNFlE8tkb98gSDXpQ3oWsrQf36h0fWpf0=";
-    "mac-arm64" = "sha256-1EofAV+hINeZJIYyBTqqs1X2mh0Q31e24guxIamnBYQ=";
+    "linux-amd64" = "sha256-/CvFndBSL9pAl0r3EoKRVT+XrkTu6aHVwAbxTyNu7sI=";
+    "linux-arm64" = "sha256-TLtrMnDOsdJdqoChZc4Gk499TZ6g53VHaQrxLtlPXH8=";
+    "mac-x64" = "sha256-QdPNHMlACmaBSHcCfbY+wfAh4r7F7IRBIgy9PLPHRL4=";
+    "mac-arm64" = "sha256-5uPh7vH+rlwn5ANQvMWzTOqNTyvyXSXXnnlCia6Ow3E=";
   };
 
   src = fetchurl {
